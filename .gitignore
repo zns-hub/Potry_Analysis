@@ -1,0 +1,19 @@
+# Environment variables (contains API keys)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual environment
+venv/
+.venv/
+
+# Model files (too large for GitHub)
+*.pkl
+rf/save_model/
